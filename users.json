@@ -1,0 +1,26 @@
+[
+    {
+        "name": "admin_sara",
+        "role": "admin",
+        "mfa_enabled": true,
+        "last_login_days": 2
+    },
+    {
+        "name": "intern_john",
+        "role": "admin",
+        "mfa_enabled": true,
+        "last_login_days": 1
+    },
+    {
+        "name": "dev_emily",
+        "role": "developer",
+        "mfa_enabled": true,
+        "last_login_days": 120
+    },
+    {
+        "name": "contractor_michael",
+        "role": "contractor",
+        "mfa_enabled": false,
+        "last_login_days": 15
+    }
+]
